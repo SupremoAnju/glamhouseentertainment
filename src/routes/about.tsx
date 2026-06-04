@@ -14,10 +14,34 @@ const values = [
 ]
 
 const team = [
-  { name: 'CEO / Founder', role: 'Chief Executive Officer', division: 'Glam House Entertainment' },
-  { name: 'Creative Director', role: 'Head of Creative', division: 'Jaywillz Studios' },
-  { name: 'Talent Manager', role: 'Head of Model Management', division: 'Glam Model Management' },
-  { name: 'Dance Director', role: 'Head of Dance Programs', division: '4BG Academy' },
+  {
+    name: 'McPherson Anju Nelson',
+    role: 'Talent & Team Manager',
+    division: 'Glam House Entertainment',
+    photo: '/images/leadership/mcpherson-anju-nelson.jpg',
+    desc: 'Oversees talent development, team operations, talent coordination, and strategic growth across all divisions under Glam House Entertainment.',
+  },
+  {
+    name: 'Abdul-Rauf Sulleymana',
+    role: 'Project & Corporate Manager',
+    division: 'Glam House Entertainment',
+    photo: '/images/leadership/abdulrauf-sulleymana.jpg',
+    desc: 'Leads project execution, strategic partnerships, corporate relations, business development, and organizational growth initiatives.',
+  },
+  {
+    name: 'Abu Safian Kafaba',
+    role: 'Project & Corporate Assistant Manager',
+    division: 'Glam House Entertainment',
+    photo: '/images/leadership/abu-safian-kafaba.jpg',
+    desc: 'Supports project management, administrative operations, stakeholder engagement, and internal coordination across all divisions.',
+  },
+  {
+    name: 'Godson Francis Ajay Junior',
+    role: 'Lead Studio Manager',
+    division: 'Jaywillz Studios | Glam House Entertainment',
+    photo: '/images/leadership/godson-francis-ajay-junior.jpg',
+    desc: 'Oversees studio operations, creative production, photography, videography, media development, and content production services.',
+  },
 ]
 
 function AboutPage() {
@@ -134,29 +158,63 @@ function AboutPage() {
       </section>
 
       {/* Leadership */}
-      <section className="py-16 px-4 sm:px-6 bg-zinc-950/50">
+      <section className="py-20 px-4 sm:px-6 bg-zinc-950/50">
         <div className="max-w-7xl mx-auto">
-          <div className="text-center mb-12">
+          <div className="text-center mb-14">
             <div className="section-divider mx-auto mb-6" />
             <h2 className="font-display font-bold text-3xl md:text-4xl text-white mb-4">
               Leadership <span className="gradient-text">Team</span>
             </h2>
-            <p className="text-gray-400 max-w-xl mx-auto">
-              Passionate industry professionals dedicated to building Africa's next generation of creative talent.
+            <p className="text-gray-400 max-w-2xl mx-auto text-base">
+              The executive team guiding the vision, growth, and development of talent across every division of Glam House Entertainment.
             </p>
           </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            {team.map((member, i) => (
-              <div key={member.name} className="text-center card-hover bg-zinc-950 border border-white/10 rounded-2xl p-6">
-                <div className="w-20 h-20 mx-auto rounded-full bg-gradient-to-br from-gold/20 to-gold/5 border border-gold/30 flex items-center justify-center mb-4 text-2xl font-bold font-display text-gold">
-                  {member.name.split(' ').map(n => n[0]).join('')}
+            {team.map((member) => (
+              <div
+                key={member.name}
+                className="group relative bg-zinc-950 border border-white/10 rounded-3xl overflow-hidden transition-all duration-500 hover:border-gold/40 hover:shadow-[0_0_40px_rgba(201,168,76,0.12)]"
+              >
+                {/* Photo */}
+                <div className="relative h-64 overflow-hidden">
+                  <img
+                    src={member.photo}
+                    alt={member.name}
+                    className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/20 to-transparent" />
+                  {/* Gold accent line */}
+                  <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-gold/60 to-transparent" />
                 </div>
-                <div className="font-display font-bold text-white mb-1">{member.name}</div>
-                <div className="text-gold text-sm mb-1">{member.role}</div>
-                <div className="text-gray-500 text-xs">{member.division}</div>
+
+                {/* Content */}
+                <div className="p-6">
+                  <h3 className="font-display font-bold text-white text-lg leading-snug mb-1 group-hover:text-gold transition-colors duration-300">
+                    {member.name}
+                  </h3>
+                  <div className="text-gold text-xs font-semibold uppercase tracking-wider mb-1">
+                    {member.role}
+                  </div>
+                  <div className="text-gray-500 text-xs mb-4 pb-4 border-b border-white/5">
+                    {member.division}
+                  </div>
+                  <p className="text-gray-400 text-xs leading-relaxed">
+                    {member.desc}
+                  </p>
+                </div>
+
+                {/* Subtle corner accent */}
+                <div className="absolute top-0 right-0 w-16 h-16 opacity-0 group-hover:opacity-100 transition-opacity duration-500"
+                  style={{ background: 'radial-gradient(circle at top right, rgba(201,168,76,0.15), transparent 70%)' }}
+                />
               </div>
             ))}
           </div>
+
+          {/* Footer statement */}
+          <p className="text-center text-gray-500 text-sm mt-10 max-w-2xl mx-auto italic">
+            Together, the leadership team oversees and supports all divisions operating under Glam House Entertainment.
+          </p>
         </div>
       </section>
 
