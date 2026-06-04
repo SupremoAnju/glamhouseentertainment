@@ -20,7 +20,7 @@ const divisions = [
     color: 'from-amber-900/30 to-black',
   },
   {
-    name: 'Groove Dance Academy',
+    name: '4BG Academy',
     category: 'Dance Training',
     description: 'Dance training and development focused on technique, performance, creativity, and discipline.',
     icon: '💃',
