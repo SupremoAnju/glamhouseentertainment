@@ -13,7 +13,7 @@ function encode(data: Record<string, string>) {
 
 const divisions = [
   'Glam Models Africa — Modeling Academy',
-  'Groove Dance Academy — Dance Training',
+  '4BG Academy — Dance Training',
   '4Bent Dance Crew — Performance',
   'Glam Creators & Influencers — Content Creation',
   'The Trendsetters — Youth Culture',

@@ -33,7 +33,7 @@ const events = [
     featured: false,
   },
   {
-    title: 'Groove Dance Academy End-of-Term Show',
+    title: '4BG Academy End-of-Term Show',
     type: 'Showcase',
     date: 'December 2023',
     location: 'Accra, Ghana',

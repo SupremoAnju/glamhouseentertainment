@@ -12,14 +12,14 @@ const talents = [
   { name: 'Abena Boateng', role: 'Influencer & Host', division: 'The Trendsetters', specialty: 'Fashion & Entertainment', tags: ['Fashion', 'Entertainment', 'Hosting'] },
   { name: 'Yaw Frimpong', role: 'Videographer', division: 'Jaywillz Studios', specialty: 'Fashion & Music Videos', tags: ['Video', 'Creative Director', 'Music'] },
   { name: 'Efua Asare', role: 'Fashion Model', division: 'Glam Models Africa', specialty: 'Haute Couture', tags: ['Haute Couture', 'Runway', 'Print'] },
-  { name: 'Nana Mensah', role: 'Afrobeats Dancer', division: 'Groove Dance Academy', specialty: 'Afrofusion', tags: ['Afrobeats', 'Afrofusion', 'Performer'] },
+  { name: 'Nana Mensah', role: 'Afrobeats Dancer', division: '4BG Academy', specialty: 'Afrofusion', tags: ['Afrobeats', 'Afrofusion', 'Performer'] },
   { name: 'Akosua Frimpong', role: 'Social Media Influencer', division: 'Glam Creators', specialty: 'Beauty & Lifestyle', tags: ['Beauty', 'Lifestyle', 'Brand Deals'] },
   { name: 'Kojo Appiah', role: 'Photographer', division: 'Jaywillz Studios', specialty: 'Portrait & Fashion', tags: ['Photography', 'Fashion', 'Portrait'] },
   { name: 'Maame Serwaa', role: 'Model & Presenter', division: 'Royal Touch Agency', specialty: 'TV & Events', tags: ['Presenting', 'Events', 'TV'] },
   { name: 'Fiifi Osei', role: 'Street Dancer', division: '4Bent Dance Crew', specialty: 'Hip-Hop & Locking', tags: ['Hip-Hop', 'Street Dance', 'Battle'] },
 ]
 
-const divisions = ['All', 'Glam Models Africa', '4Bent Dance Crew', 'Glam Creators', 'Groove Dance Academy', 'Royal Touch Agency', 'Jaywillz Studios', 'The Trendsetters']
+const divisions = ['All', 'Glam Models Africa', '4Bent Dance Crew', 'Glam Creators', '4BG Academy', 'Royal Touch Agency', 'Jaywillz Studios', 'The Trendsetters']
 
 const accentColors = ['#C9A84C', '#E8C96B', '#A07830', '#D4A850', '#8B6914', '#B8952A']
 

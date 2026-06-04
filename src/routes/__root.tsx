@@ -156,7 +156,7 @@ function Footer() {
           <div>
             <h4 className="text-white font-semibold text-sm uppercase tracking-widest mb-4">Our Divisions</h4>
             <ul className="space-y-2">
-              {['Glam Models Africa', 'Glam Model Management', 'Groove Dance Academy', '4Bent Dance Crew', 'Glam Creators & Influencers', 'The Trendsetters', 'Jaywillz Studios'].map((d) => (
+              {['Glam Models Africa', 'Glam Model Management', '4BG Academy', '4Bent Dance Crew', 'Glam Creators & Influencers', 'The Trendsetters', 'Jaywillz Studios'].map((d) => (
                 <li key={d}>
                   <Link to="/divisions" className="text-gray-400 text-sm hover:text-gold transition-colors">{d}</Link>
                 </li>

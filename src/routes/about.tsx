@@ -17,7 +17,7 @@ const team = [
   { name: 'CEO / Founder', role: 'Chief Executive Officer', division: 'Glam House Entertainment' },
   { name: 'Creative Director', role: 'Head of Creative', division: 'Jaywillz Studios' },
   { name: 'Talent Manager', role: 'Head of Model Management', division: 'Glam Model Management' },
-  { name: 'Dance Director', role: 'Head of Dance Programs', division: 'Groove Dance Academy' },
+  { name: 'Dance Director', role: 'Head of Dance Programs', division: '4BG Academy' },
 ]
 
 function AboutPage() {
